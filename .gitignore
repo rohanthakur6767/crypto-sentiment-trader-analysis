@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large generated artifact (regenerate via `python -m src.run_pipeline`)
+data/processed/trades_clean.parquet
+
+# Keep raw inputs and small processed CSVs tracked; uncomment to exclude raw:
+# data/raw/
+data/raw/*.csv
+__pycache__/
+.ipynb_checkpoints/
+venv/
+*.parquet

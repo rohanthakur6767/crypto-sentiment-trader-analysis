@@ -1,0 +1,12 @@
+# Core analysis stack (pinned to versions used to produce the results)
+pandas>=2.2,<3.0
+numpy>=2.0,<3.0
+matplotlib>=3.8,<4.0
+seaborn>=0.13,<0.14
+scipy>=1.13,<2.0
+
+# Parquet engine for saving the cleaned trade-level table
+pyarrow>=15.0
+
+# To run notebooks/analysis.ipynb top-to-bottom
+jupyter>=1.0
